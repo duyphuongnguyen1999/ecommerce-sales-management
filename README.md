@@ -47,7 +47,7 @@ Website quản lý bán hàng dành cho người bán trên các sàn thương m
 | MySQL | 8.0+ | Database |
 | Apache Tomcat | 9.x | Application server |
 | HTML5/CSS3 | - | Frontend UI |
-| JavaScript | ES6+ | Client-side interactions |
+
 
 ## 📦 Yêu cầu hệ thống
 
@@ -55,7 +55,7 @@ Website quản lý bán hàng dành cho người bán trên các sàn thương m
 - ☕ JDK 8 trở lên
 - 🗄️ MySQL Server 8.0+
 - 🚀 Apache Tomcat 9.x hoặc 10.x
-- 💻 IDE: Eclipse/IntelliJ IDEA (khuyến nghị) hoặc VS Code
+- 💻 IDE: Apache Netbean (khuyến nghị), Eclipse/IntelliJ IDEA hoặc VS Code
 
 ### Thư viện:
 - MySQL Connector/J 8.x
@@ -114,13 +114,13 @@ http://localhost:8080/ecommerce-sales/
 ## 📸 Screenshots
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](./screenshots/dashboard.png)
 
 ### Quản lý sản phẩm
-![Products](screenshots/products.png)
+![Products](./screenshots/products.png)
 
 ### Thống kê
-![Statistics](screenshots/statistics.png)
+![Statistics](./screenshots/statistics.png)
 
 ## 📁 Cấu trúc Project
 
@@ -267,16 +267,10 @@ Project này sử dụng MIT License - xem file [LICENSE](LICENSE) để biết 
 ## 👨‍💻 Tác giả
 
 **[Tên của bạn]**
-- 📧 Email: your.email@example.com
-- 🐙 GitHub: [@yourusername](https://github.com/yourusername)
-- 📱 Facebook: [Your Name](https://facebook.com/yourprofile)
+- 📧 Email: duyphuongnguyen1999@gmail.com
+- 🐙 GitHub: [@duyphuongnguyen1999](https://github.com/duyphuongnguyen1999)
+- 📱 Facebook: [Duy Phương Nguyễn](https://www.facebook.com/duyphuong.nguyen.1213)
 
-## 🙏 Lời cảm ơn
-
-- Giảng viên môn Lập trình Web
-- Cộng đồng Java/Servlet
-- Stack Overflow community
-- MySQL documentation team
 
 ## 📚 Tài liệu tham khảo
 
