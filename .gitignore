@@ -1,0 +1,65 @@
+# Compiled class files
+*.class
+target/
+build/
+
+# Log files
+*.log
+
+# Package Files
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# IDE Files
+.idea/
+*.iml
+*.iws
+*.ipr
+.project
+.classpath
+.settings/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Database
+*.sql.backup
+*.sql.bak
+
+# Tomcat
+/bin/
+/conf/
+/logs/
+/temp/
+/webapps/
+/work/
+
+# Build output
+out/
+dist/
+
+# Environment files
+.env
+*.properties.local
+
+# Test files
+test-output/
+*.test
+
+# Coverage reports
+coverage/
+*.lcov
