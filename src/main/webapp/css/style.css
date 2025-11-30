@@ -1,4 +1,6 @@
-/* Reset & Base Styles */
+/* =======================================
+   Reset & Base Styles
+======================================= */
 * {
     margin: 0;
     padding: 0;
@@ -32,7 +34,9 @@ body {
     padding: 0 20px;
 }
 
-/* Header & Navigation */
+/* =======================================
+   Header & Navigation
+======================================= */
 .site-header {
     background: #fff;
     box-shadow: var(--shadow);
@@ -123,7 +127,9 @@ body {
     cursor: pointer;
 }
 
-/* Landing Page */
+/* =======================================
+   Landing Page / Hero
+======================================= */
 .landing-page {
     min-height: 100vh;
     display: flex;
@@ -162,6 +168,9 @@ body {
     text-shadow: none;
 }
 
+/* =======================================
+   Features Section
+======================================= */
 .features {
     padding: 4rem 0;
     background: #fff;
@@ -185,7 +194,7 @@ body {
     padding: 2rem;
     border-radius: var(--radius);
     background: var(--light);
-    transition: transform 0.3s, box-shadow 0.3s;
+    transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
     border: 2px solid transparent;
 }
 
@@ -211,6 +220,9 @@ body {
     line-height: 1.6;
 }
 
+/* =======================================
+   Footer (simple)
+======================================= */
 .footer {
     background: var(--dark);
     color: #fff;
@@ -223,12 +235,9 @@ body {
     margin: 0.5rem 0;
 }
 
-.btn-sm {
-    padding: 0.5rem 1rem;
-    font-size: 0.9rem;
-}
-
-/* Main Content */
+/* =======================================
+   Main Content Layout
+======================================= */
 .main-content {
     padding: 2rem 0;
     min-height: calc(100vh - 200px);
@@ -247,7 +256,9 @@ body {
     margin-bottom: 2rem;
 }
 
-/* Buttons */
+/* =======================================
+   Buttons
+======================================= */
 .btn {
     display: inline-block;
     padding: 0.75rem 1.5rem;
@@ -303,11 +314,6 @@ body {
     color: #fff;
 }
 
-.btn-sm {
-    padding: 0.4rem 0.8rem;
-    font-size: 0.9rem;
-}
-
 .btn-edit {
     background: #FFC107;
     color: #333;
@@ -344,7 +350,14 @@ body {
     border-color: var(--primary-color);
 }
 
-/* Dashboard Stats */
+.btn-sm {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.9rem;
+}
+
+/* =======================================
+   Dashboard Stats
+======================================= */
 .stats-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -386,7 +399,48 @@ body {
     font-size: 0.9rem;
 }
 
-/* Quick Actions */
+/* Rank / Medal */
+.rank {
+    font-size: 1.5rem;
+    text-align: center;
+    font-weight: bold;
+    width: 84px;
+}
+
+.stats-table td.rank {
+    width: 84px;
+    text-align: center;
+}
+
+.medal {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    font-weight: 700;
+    color: #fff;
+    box-shadow: var(--shadow);
+    border: 2px solid rgba(0,0,0,0.06);
+    font-variant-numeric: tabular-nums;
+}
+
+.medal-gold {
+    background: linear-gradient(180deg, #FFD54F 0%, #FFB300 100%);
+}
+
+.medal-silver {
+    background: linear-gradient(180deg, #E0E0E0 0%, #BDBDBD 100%);
+}
+
+.medal-bronze {
+    background: linear-gradient(180deg, #D7A86E 0%, #B0742A 100%);
+}
+
+/* =======================================
+   Quick Actions & Time Stats
+======================================= */
 .quick-actions {
     background: #fff;
     padding: 2rem;
@@ -402,7 +456,6 @@ body {
     margin-top: 1rem;
 }
 
-/* Time Stats */
 .time-stats {
     background: #fff;
     padding: 2rem;
@@ -438,7 +491,13 @@ body {
     margin-bottom: 0.5rem;
 }
 
-/* Search & Filter */
+.time-cell {
+    white-space: nowrap;
+}
+
+/* =======================================
+   Search & Filter
+======================================= */
 .search-filter {
     background: #fff;
     padding: 1.5rem;
@@ -461,30 +520,15 @@ body {
     font-size: 1rem;
 }
 
-.btn-search {
-    background: var(--secondary-color);
-    color: #fff;
-}
-
 .filter-buttons {
     display: flex;
     gap: 0.5rem;
     flex-wrap: wrap;
 }
 
-.btn-filter {
-    background: var(--light);
-    color: var(--dark);
-    padding: 0.5rem 1rem;
-    border: 1px solid var(--border);
-}
-
-.btn-filter:hover {
-    background: var(--primary-color);
-    color: #fff;
-}
-
-/* Tables */
+/* =======================================
+   Tables
+======================================= */
 .table-responsive {
     background: #fff;
     border-radius: var(--radius);
@@ -540,7 +584,9 @@ tbody tr:hover {
     color: #999;
 }
 
-/* Badges */
+/* =======================================
+   Badges
+======================================= */
 .badge {
     display: inline-block;
     padding: 0.3rem 0.8rem;
@@ -569,7 +615,9 @@ tbody tr:hover {
     color: #9c27b0;
 }
 
-/* Forms */
+/* =======================================
+   Forms
+======================================= */
 .form-container {
     background: #fff;
     padding: 2rem;
@@ -638,7 +686,9 @@ textarea.form-control {
     margin-top: 2rem;
 }
 
-/* Footer */
+/* =======================================
+   Complex Footer (site-footer)
+======================================= */
 .site-footer {
     background: #333;
     color: #fff;
@@ -653,7 +703,8 @@ textarea.form-control {
     margin-bottom: 2rem;
 }
 
-.footer-section h3, .footer-section h4 {
+.footer-section h3,
+.footer-section h4 {
     margin-bottom: 1rem;
 }
 
@@ -680,7 +731,9 @@ textarea.form-control {
     border-top: 1px solid #555;
 }
 
-/* Stats Pages */
+/* =======================================
+   Stats Pages / Info Boxes
+======================================= */
 .section-title {
     font-size: 1.5rem;
     margin: 2rem 0 1rem;
@@ -691,16 +744,6 @@ textarea.form-control {
     color: #666;
     margin-bottom: 2rem;
     font-size: 1rem;
-}
-
-.rank {
-    font-size: 1.5rem;
-    text-align: center;
-    font-weight: bold;
-}
-
-.time-cell {
-    white-space: nowrap;
 }
 
 .info-box {
@@ -730,6 +773,7 @@ textarea.form-control {
     text-align: center;
 }
 
+/* Filter Sections for Stats */
 .filter-section {
     background: #fff;
     padding: 1.5rem;
@@ -744,7 +788,7 @@ textarea.form-control {
 .year-filter-form {
     display: flex;
     gap: 1rem;
-    align-items: end;
+    align-items: flex-end;
     flex-wrap: wrap;
 }
 
@@ -756,6 +800,7 @@ textarea.form-control {
     margin-bottom: 0.5rem;
 }
 
+/* Charts & Stats Tables */
 .chart-container {
     background: #fff;
     border-radius: var(--radius);
@@ -789,6 +834,9 @@ textarea.form-control {
     background: var(--light);
 }
 
+/* =======================================
+   Link Cards / Action Links
+======================================= */
 .link-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
@@ -847,7 +895,11 @@ textarea.form-control {
     font-style: italic;
 }
 
-/* Responsive */
+/* =======================================
+   Responsive
+======================================= */
+
+/* General tablet / below */
 @media (max-width: 768px) {
     .navbar .container {
         flex-wrap: wrap;
@@ -940,7 +992,8 @@ textarea.form-control {
         font-size: 0.9rem;
     }
     
-    th, td {
+    th,
+    td {
         padding: 0.5rem;
     }
     
@@ -963,61 +1016,18 @@ textarea.form-control {
     .form-row {
         grid-template-columns: 1fr;
     }
+}
 
-    .stats-grid{
-      grid-template-columns: repeat(4, minmax(0, 1fr)); 
-      gap: 1.25rem;
-      min-width: 0;
-    }
-    
-    @media (max-width: 1024px){
-      .stats-grid{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    }
-    
-    @media (max-width: 560px){
-      .stats-grid{ grid-template-columns: 1fr; }
+/* Stats grid tweaks for medium screens */
+@media (max-width: 1024px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
 
-.rank {
-    width: 84px;        
-    text-align: center;
+/* Stats grid for small screens */
+@media (max-width: 560px) {
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
 }
-
-.medal {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 36px;
-    height: 36px;
-    border-radius: 50%;
-    font-weight: 700;
-    color: #fff;
-    box-shadow: var(--shadow);
-    border: 2px solid rgba(0,0,0,0.06);
-    font-variant-numeric: tabular-nums;
-}
-
-.medal-gold {
-    background: linear-gradient(180deg, #FFD54F 0%, #FFB300 100%);
-}
-
-.medal-silver {
-    background: linear-gradient(180deg, #E0E0E0 0%, #BDBDBD 100%);
-}
-
-.medal-bronze {
-    background: linear-gradient(180deg, #D7A86E 0%, #B0742A 100%);
-}
-/* Rank medal */
-.stats-table td.rank { width: 84px; text-align: center; }
-
-.medal{
-  display:inline-flex; align-items:center; justify-content:center;
-  width:36px; height:36px; border-radius:50%;
-  font-weight:700; color:#fff; box-shadow: var(--shadow);
-  border:2px solid rgba(0,0,0,0.06); font-variant-numeric: tabular-nums;
-}
-.medal-gold   { background: linear-gradient(180deg,#FFD54F 0%,#FFB300 100%); }
-.medal-silver { background: linear-gradient(180deg,#E0E0E0 0%,#BDBDBD 100%); }
-.medal-bronze { background: linear-gradient(180deg,#D7A86E 0%,#B0742A 100%); }
