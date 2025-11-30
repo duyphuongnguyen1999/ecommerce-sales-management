@@ -1,16 +1,38 @@
 package com.ecommerce.config;
 
+import java.io.InputStream;
+import java.util.Properties;
+
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.SQLException;
 
 public class DatabaseConfig {
-    // QUAN TRỌNG: Thay đổi các thông tin sau cho đúng với MySQL của bạn
-    private static final String HOST = "localhost";  // Hoặc "127.0.0.1"
-    private static final String PORT = "3306";       // Port mặc định của MySQL
-    private static final String DATABASE = "ecommerce_sales";
-    private static final String USERNAME = "root";
-    private static final String PASSWORD = "admin";       
+    // Get Database connection config from 'db.properties'
+    private static String HOST;
+    private static String PORT;
+    private static String DATABASE;
+    private static String USERNAME;
+    private static String PASSWORD;
+    
+    private static final Properties props = new Properties();
+    
+    static {
+        try (InputStream input = DatabaseConfig.class
+                .getClassLoader()
+                .getResourceAsStream("db.properties")) {
+            
+            props.load(input);
+            HOST = props.getProperty("db.host");
+            PORT = props.getProperty("db.port");
+            DATABASE = props.getProperty("db.name");
+            USERNAME = props.getProperty("db.username");
+            PASSWORD = props.getProperty("db.password");
+
+        } catch (Exception ex) {
+            ex.printStackTrace();
+        }
+    }
     
     // Build connection URL
     private static final String URL = "jdbc:mysql://" + HOST + ":" + PORT + "/" + DATABASE 
