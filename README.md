@@ -174,7 +174,7 @@ hoặc **Quản Lý Sản Phẩm** → Click "Thêm Sản Phẩm Mới"
 
 ### Đánh dấu sản phẩm đã bán
 
-![Products](./screenshots/products.png)
+![Products](./screenshots/sold.png)
 
 1. Vào **Quản Lý Sản Phẩm**
 2. Click nút ✅ ở sản phẩm cần đánh dấu
