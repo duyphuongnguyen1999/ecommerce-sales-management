@@ -78,17 +78,20 @@ cd ecommerce-sales-management
 mysql -u root -p
 
 # Import database
-source database/ecommerce_sales.sql
+source database/ecommerce_sales.sql;
+source database/manual_insert_data_to_revenue_stats.sql;
 ```
 
 ### Bước 3: Cấu hình
 
-Mở file `src/main/java/com/ecommerce/config/DatabaseConfig.java`:
+Mở file `src/main/resources/db.properties` sửa cấu hình kết nối MySQL:
 
 ```java
-private static final String URL = "jdbc:mysql://localhost:3306/ecommerce_sales";
-private static final String USERNAME = "root";
-private static final String PASSWORD = "your_password";  // Đổi password của bạn
+db.host=yourHost
+db.port=yourPort 
+db.name=ecommerce_sales
+db.username=yourUsername
+db.password=yourPassword
 ```
 
 ### Bước 4: Build & Deploy
@@ -138,8 +141,11 @@ ecommerce-sales-management/
 │   │   └── web.xml      # Deployment descriptor
 │   ├── css/             # Stylesheets
 │   └── index.jsp        # Landing page
+├── src/main/resources/
+│   ├── db.properties    # Database connection configuration
 ├── database/
 │   └── ecommerce_sales.sql
+│   └── manual_insert_data_to_revenue_stats.sql
 └── README.md
 ```
 
@@ -148,6 +154,13 @@ ecommerce-sales-management/
 ### Thêm sản phẩm mới
 
 1. Vào trang **Dashboard** → Click "Thêm Sản Phẩm Mới"
+
+![Dashboard](./screenshots/dashboard.png)
+
+hoặc **Quản Lý Sản Phẩm** → Click "Thêm Sản Phẩm Mới"
+
+![Products](./screenshots/products.png)
+
 2. Điền thông tin:
    - Tên sản phẩm
    - Giá nhập, giá bán
@@ -157,7 +170,11 @@ ecommerce-sales-management/
 3. Hệ thống tự động tính lợi nhuận dự kiến
 4. Click "Thêm Sản Phẩm"
 
+![Add New Product](./screenshots/add_product.png)
+
 ### Đánh dấu sản phẩm đã bán
+
+![Products](./screenshots/products.png)
 
 1. Vào **Quản Lý Sản Phẩm**
 2. Click nút ✅ ở sản phẩm cần đánh dấu
@@ -167,6 +184,8 @@ ecommerce-sales-management/
    - Tính toán vào thống kê
 
 ### Xem thống kê
+
+![Statistics](./screenshots/statistics.png)
 
 1. Vào **Thống Kê** từ menu
 2. Chọn loại thống kê:
@@ -266,7 +285,7 @@ Project này sử dụng MIT License - xem file [LICENSE](LICENSE) để biết 
 
 ## 👨‍💻 Tác giả
 
-**[Tên của bạn]**
+**Nguyễn Duy Phương - D23 PTIT**
 - 📧 Email: duyphuongnguyen1999@gmail.com
 - 🐙 GitHub: [@duyphuongnguyen1999](https://github.com/duyphuongnguyen1999)
 - 📱 Facebook: [Duy Phương Nguyễn](https://www.facebook.com/duyphuong.nguyen.1213)
